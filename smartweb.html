@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>BR_Legend | Smart Tech Sports Hub</title>
+
+<style>
+
+/* =========================
+   ROOT THEME
+========================= */
+:root{
+    --bg:#0b1220;
+    --card:rgba(255,255,255,0.06);
+    --text:white;
+    --accent:#3b82f6;
+}
+
+body.light{
+    --bg:#f5f7fb;
+    --card:white;
+    --text:#111;
+    --accent:#2563eb;
+}
+
+/* =========================
+   GLOBAL
+========================= */
+body{
+    margin:0;
+    font-family:Segoe UI;
+    background:var(--bg);
+    color:var(--text);
+    transition:0.3s;
+}
+
+/* =========================
+   HERO
+========================= */
+.hero{
+    text-align:center;
+    padding:70px 20px;
+    background:linear-gradient(135deg,#1e3a8a,#0f172a);
+}
+
+.hero h1{
+    font-size:3rem;
+    margin:0;
+}
+
+/* =========================
+   NAV
+========================= */
+nav{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:15px;
+    background:rgba(0,0,0,0.3);
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:var(--text);
+    text-decoration:none;
+    font-weight:bold;
+    opacity:0.7;
+}
+
+nav a:hover{
+    opacity:1;
+}
+
+/* =========================
+   SEARCH
+========================= */
+#search{
+    width:90%;
+    display:block;
+    margin:20px auto;
+    padding:12px;
+    border-radius:10px;
+    border:none;
+}
+
+/* =========================
+   GRID SYSTEM
+========================= */
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:15px;
+    padding:20px;
+}
+
+/* =========================
+   CARD DESIGN
+========================= */
+.card{
+    background:var(--card);
+    padding:15px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+/* =========================
+   BUTTON
+========================= */
+button{
+    background:var(--accent);
+    border:none;
+    padding:10px;
+    border-radius:8px;
+    color:white;
+    cursor:pointer;
+}
+
+/* =========================
+   DASHBOARD
+========================= */
+.dashboard{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+    padding:20px;
+}
+
+.stat{
+    background:var(--card);
+    padding:15px;
+    border-radius:12px;
+    text-align:center;
+}
+
+/* =========================
+   AI CHAT
+========================= */
+.ai{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    width:250px;
+    background:var(--card);
+    border-radius:12px;
+}
+
+.ai-header{
+    background:var(--accent);
+    padding:10px;
+    cursor:pointer;
+}
+
+.ai-body{
+    display:none;
+    padding:10px;
+}
+
+input{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    border-radius:6px;
+    border:none;
+}
+
+/* =========================
+   SOCIETY SECTION
+========================= */
+.society{
+    padding:30px;
+    text-align:center;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+<h1>🔥 BR_Legend</h1>
+<p>AI Sports • Cars • Real Madrid • Motivation • Technology</p>
+</div>
+
+<!-- NAV -->
+<nav>
+<a href="#">Home</a>
+<a href="#sports">Sports</a>
+<a href="#cars">Cars</a>
+<a href="#players">Players</a>
+<a href="#society">Society</a>
+</nav>
+
+<!-- SEARCH -->
+<input id="search" placeholder="Search anything..." onkeyup="search()">
+
+<!-- DASHBOARD -->
+<div class="dashboard">
+<div class="stat">⚽ Goals: 120+</div>
+<div class="stat">🏆 Trophies: 15</div>
+<div class="stat">🚗 Cars: 50+</div>
+</div>
+
+<!-- PLAYERS -->
+<section id="players">
+<h2 style="padding-left:20px;">⚽ Real Madrid Players</h2>
+
+<div class="grid">
+<div class="card">Mbappé</div>
+<div class="card">Vinícius Jr</div>
+<div class="card">Bellingham</div>
+<div class="card">Courtois</div>
+</div>
+</section>
+
+<!-- CARS -->
+<section id="cars">
+<h2 style="padding-left:20px;">🚗 Cars</h2>
+
+<div class="grid">
+<div class="card">Ferrari</div>
+<div class="card">Lamborghini</div>
+<div class="card">Porsche</div>
+</div>
+</section>
+
+<!-- SPORTS -->
+<section id="sports">
+<h2 style="padding-left:20px;">🏆 Sports</h2>
+
+<div class="grid">
+<div class="card">Football</div>
+<div class="card">Basketball</div>
+<div class="card">Tennis</div>
+</div>
+</section>
+
+<!-- MOTIVATION VIDEO -->
+<section>
+<h2 style="padding-left:20px;">🎥 Motivation</h2>
+
+<div class="grid">
+<div class="card">
+<iframe width="100%" height="200" src="https://www.youtube.com/embed/ZXsQAXx_ao0"></iframe>
+</div>
+
+<div class="card">
+<iframe width="100%" height="200" src="https://www.youtube.com/embed/KxGRhd_iWuE"></iframe>
+</div>
+</div>
+</section>
+
+<!-- SOCIETY IMPORTANCE -->
+<section id="society" class="society">
+<h2>🌍 Importance & Use to Society</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>⚽ Sports</h3>
+<p>Improves health, teamwork, discipline, and unity worldwide.</p>
+</div>
+
+<div class="card">
+<h3>🤖 Technology</h3>
+<p>AI systems help people learn, analyze data, and make better decisions.</p>
+</div>
+
+<div class="card">
+<h3>🚗 Cars & Engineering</h3>
+<p>Improves transportation, innovation, and modern mobility systems.</p>
+</div>
+
+<div class="card">
+<h3>💪 Motivation</h3>
+<p>Builds confidence, discipline, and success mindset.</p>
+</div>
+
+</div>
+</section>
+
+<!-- AI CHAT -->
+<div class="ai">
+<div class="ai-header" onclick="toggleAI()">🤖 AI</div>
+<div class="ai-body" id="ai">
+<input onkeyup="ai(this.value)" placeholder="Ask something...">
+<p id="reply"></p>
+</div>
+</div>
+
+<script>
+
+/* THEME (optional future upgrade) */
+
+/* SEARCH */
+function search(){
+    let input = document.getElementById("search").value.toLowerCase();
+    let cards = document.getElementsByClassName("card");
+
+    for(let c of cards){
+        c.style.display = c.innerText.toLowerCase().includes(input)
+        ? "block" : "none";
+    }
+}
+
+/* AI TOGGLE */
+function toggleAI(){
+    let ai = document.getElementById("ai");
+    ai.style.display = ai.style.display === "block" ? "none" : "block";
+}
+
+/* AI LOGIC */
+function ai(text){
+    text = text.toLowerCase();
+
+    let reply = "";
+
+    if(text.includes("real madrid")){
+        reply = "Real Madrid is one of the greatest clubs in history!";
+    }
+    else if(text.includes("mbappe")){
+        reply = "Mbappé is a world-class forward with speed and goals!";
+    }
+    else if(text.includes("car")){
+        reply = "Top cars: Ferrari, Lamborghini, Porsche.";
+    }
+    else if(text.includes("motivation")){
+        reply = "Never give up. Success takes time.";
+    }
+    else{
+        reply = "Ask about sports, cars, or motivation.";
+    }
+
+    document.getElementById("reply").innerText = reply;
+}
+
+</script>
+
+</body>
+</html>
